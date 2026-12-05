@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI Sales Call Simulator</title>
+    <link rel="stylesheet" href="/static/style.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="hero">
+        <div>
+          <p class="eyebrow">AI Sales Call Simulator</p>
+          <h1>Trigger an outbound demo call in seconds</h1>
+          <p class="summary">
+            Enter a phone number, click <strong>Call</strong>, and watch the simulator send a Twilio voice webhook or a local simulation.
+          </p>
+        </div>
+      </header>
+
+      <main class="dashboard-card">
+        <div class="card-row">
+          <label for="phone-input">Phone number</label>
+          <input id="phone-input" placeholder="+1234567890" />
+        </div>
+
+        <div class="card-row card-actions">
+          <button id="call-button" class="primary-btn">Call</button>
+          <span id="status-pill" class="status-pill">Ready</span>
+        </div>
+
+        <div class="animation-panel" aria-hidden="true">
+          <div class="phone-animation">
+            <div class="phone-screen"></div>
+            <div class="ring ring-1"></div>
+            <div class="ring ring-2"></div>
+          </div>
+          <p id="animation-label">Waiting to connect…</p>
+        </div>
+
+        <section class="log-panel">
+          <h2>Call activity</h2>
+          <div id="log-output" class="log-output">No call initiated yet.</div>
+        </section>
+      </main>
+    </div>
+
+    <script src="/static/app.js"></script>
+  </body>
+</html>
